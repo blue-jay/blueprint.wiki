@@ -1,0 +1,64 @@
+```bash
+################################################################################
+# Install Go
+################################################################################
+
+# Install Go from msi
+https://golang.org/dl/
+
+# Create a workspace folder
+mkdir -p ~/godev/workspace
+cd ~/godev/workspace
+
+# Set PATH and GOPATH
+# You should also add these to ~/.bash_profile
+export GOPATH=$HOME/godev/workspace
+export PATH=$PATH:$GOPATH/bin
+
+################################################################################
+# Install Jay
+################################################################################
+
+# Download and build Jay
+go get github.com/blue-jay/jay
+
+################################################################################
+# Download Blueprint
+################################################################################
+
+# Download and build Blueprint
+go get github.com/blue-jay/blueprint
+cd ~/godev/workspace/src/github.com/blue-jay/blueprint
+
+################################################################################
+# Set Up MySQL Datbaase
+################################################################################
+
+# Create a new env.json configuration file
+jay env make
+
+# Export environment variable
+export JAYCONFIG=$HOME/godev/workspace/src/github.com/blue-jay/blueprint/env.json
+
+# Start an instance of MySQL using Docker
+docker run --name=mysql57 -p 3306:3306 -e MYSQL_ALLOW_EMPTY_PASSWORD=yes -d mysql:5.7
+
+# Open env.json in an editor and change the Database.MySQL.Hostname to your
+# docker container IP (for example: 192.168.99.100)
+
+# Apply the initial migration to the database
+jay migrate all
+
+################################################################################
+# Start Blueprint Webserver
+################################################################################
+
+# Build Blueprint
+go build
+
+# Run Blueprint
+sudo ./blueprint
+
+# Open browser
+open http://localhost
+```
