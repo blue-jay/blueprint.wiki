@@ -42,7 +42,9 @@ export JAYCONFIG=$HOME/godev/workspace/src/github.com/blue-jay/blueprint/env.jso
 
 # Start an instance of MySQL using Docker
 docker run --name=mysql57 -p 3306:3306 -e MYSQL_ALLOW_EMPTY_PASSWORD=yes -d mysql:5.7
-# Open env.json in an editor and change the Database.MySQL.Hostname to your docker container IP (for example: 192.168.99.100)
+
+# Open env.json in an editor and change the Database.MySQL.Hostname to your
+# docker container IP (for example: 192.168.99.100)
 
 # Apply the initial migration to the database
 jay migrate all
