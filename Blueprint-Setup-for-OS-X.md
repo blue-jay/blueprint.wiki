@@ -1,5 +1,3 @@
-Thanks to [ralic](https://github.com/ralic) for these instructions.
-
 ```bash
 ################################################################################
 # Install Go using Homebrew
@@ -62,3 +60,5 @@ sudo ./blueprint
 # Open browser
 open http://localhost
 ```
+
+Thanks to [ralic](https://github.com/ralic) for helping with the OS X testing.
