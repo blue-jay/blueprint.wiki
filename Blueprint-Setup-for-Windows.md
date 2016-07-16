@@ -3,17 +3,20 @@
 # Install Go
 ################################################################################
 
-# Install Go from msi
-https://golang.org/dl/
+# Install Go from MSI installer: https://golang.org/dl/
 
 # Create a workspace folder
-mkdir -p ~/godev/workspace
-cd ~/godev/workspace
+mkdir %USERPROFILE%\godev\workspace
 
-# Set PATH and GOPATH
-# You should also add these to ~/.bash_profile
-export GOPATH=$HOME/godev/workspace
-export PATH=$PATH:$GOPATH/bin
+# Open the Environment variables
+# control system -> Advanced system settings -> Environment variables
+
+# Make sure system variable PATH includes: C:\Go\bin
+# Set user variable GOPATH to:%USERPROFILE%\godev\workspace
+# Append to user variable PATH (separate with semicolon): %USERPROFILE%\godev\workspace\bin
+
+# Close terminal and reopen
+cd %USERPROFILE%\godev\workspace
 
 ################################################################################
 # Install Jay
