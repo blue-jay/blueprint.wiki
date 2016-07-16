@@ -1,4 +1,4 @@
-Thanks to @ralic for these instructions.
+Thanks to [ralic](https://github.com/ralic) for these instructions.
 
 ```bash
 ################################################################################
