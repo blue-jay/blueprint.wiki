@@ -8,31 +8,29 @@ Thanks to [ralic](https://github.com/ralic) for these instructions.
 # Install Go
 brew install go
 
+# Create a workspace folder
+mkdir -p ~/godev/workspace
+cd ~/godev/workspace
+
 # Set PATH and GOPATH
-# You could also add these to ~.bash_profile
-export PATH=$PATH:/usr/local/opt/go/libexec/bin
-export GOPATH=/usr/local/opt/go/libexec/bin
+# You should also add these to ~/.bash_profile
+export GOPATH=$HOME/godev/workspace
+export PATH=$PATH:$GOPATH/bin
 
 ################################################################################
 # Install Jay
 ################################################################################
 
-# Clone Jay
+# Download and build Jay
 go get github.com/blue-jay/jay
-
-# Build Jay
-cd jay
-go build 
-cp jay /usr/local/bin 
 
 ################################################################################
 # Download Blueprint
 ################################################################################
 
-# Clone Blueprint
+# Download and build Blueprint
 go get github.com/blue-jay/blueprint
-
-# CD to the blueprint folder
+cd ~/godev/workspace/src/github.com/blue-jay/blueprint
 
 ################################################################################
 # Set Up MySQL Datbaase
@@ -42,9 +40,11 @@ go get github.com/blue-jay/blueprint
 jay env make
 
 # Export environment variable
-export JAYCONFIG=./env.json
+export JAYCONFIG=$HOME/godev/workspace/src/github.com/blue-jay/blueprint/env.json
 
-# Edit env.json to update the MySQL username and password values
+# Start an instance of MySQL using Docker
+docker run --name=mysql57 -p 3306:3306 -e MYSQL_ALLOW_EMPTY_PASSWORD=yes -d mysql:5.7
+# Open env.json in an editor and change the Database.MySQL.Hostname to your docker container IP (for example: 192.168.99.100)
 
 # Apply the initial migration to the database
 jay migrate all
