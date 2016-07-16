@@ -1,1 +1,3 @@
-Welcome to the blueprint wiki!
+# Getting Started
+
+[Blueprint Setup for OS X](/wiki/Blueprint-Setup-for-OS-X)
