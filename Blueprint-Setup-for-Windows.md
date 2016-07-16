@@ -13,7 +13,8 @@ mkdir %USERPROFILE%\godev\workspace
 
 # Make sure system variable PATH includes: C:\Go\bin
 # Set user variable GOPATH to:%USERPROFILE%\godev\workspace
-# Append to user variable PATH (separate with semicolon): %USERPROFILE%\godev\workspace\bin
+# Append to user variable PATH (separate with semicolon):
+# %USERPROFILE%\godev\workspace\bin
 
 # Close terminal and reopen
 cd %USERPROFILE%\godev\workspace
