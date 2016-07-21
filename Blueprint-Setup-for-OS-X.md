@@ -46,6 +46,9 @@ docker run --name=mysql57 -p 3306:3306 -e MYSQL_ALLOW_EMPTY_PASSWORD=yes -d mysq
 # Open env.json in an editor and change the Database.MySQL.Hostname to your
 # docker container IP (for example: 192.168.99.100)
 
+# You may also want to change the Server.HTTPPort in env.json from 80 to 8080
+# if you don't want to run the run command below with sudo
+
 # Apply the initial migration to the database
 jay migrate all
 
