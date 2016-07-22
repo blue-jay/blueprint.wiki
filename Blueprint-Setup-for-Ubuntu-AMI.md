@@ -46,8 +46,20 @@ cd ~/godev/workspace/src/github.com/blue-jay/blueprint
 # Set Up MySQL Database
 ################################################################################
 
+# Download the latest version of mysql-apt-config from: http://repo.mysql.com/
+wget http://dev.mysql.com/get/mysql-apt-config_0.7.3-1_all.deb
+
+# Install the package and choose the MySQL version (5.6 or 5.7)
+sudo dpkg -i mysql-apt-config*.deb
+
+# Delete the file from disk
+rm mysql-apt-config*.deb
+
+# Update the package index
+sudo apt-get update
+
 # Install MySQL (and set your root password when prompted)
-sudo apt-get install mysql-server-5.6
+sudo apt-get install mysql-server
 
 # Secure MySQL
 sudo mysql_secure_installation
