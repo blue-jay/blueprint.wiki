@@ -1,4 +1,6 @@
 # Getting Started
 
+- [Blueprint Setup for Amazon AMI](Blueprint-Setup-for-Amazon-AMI)
+- [Blueprint Setup for Ubuntu AMI](Blueprint-Setup-for-Ubuntu-AMI)
 - [Blueprint Setup for OS X](Blueprint-Setup-for-OS-X)
 - [Blueprint Setup for Windows](Blueprint-Setup-for-Windows)
