@@ -31,7 +31,7 @@ go get github.com/blue-jay/blueprint
 cd ~/godev/workspace/src/github.com/blue-jay/blueprint
 
 ################################################################################
-# Set Up MySQL Datbaase
+# Set Up MySQL Database
 ################################################################################
 
 # Create a new env.json configuration file
