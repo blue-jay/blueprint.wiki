@@ -39,7 +39,7 @@ go get github.com/blue-jay/jay
 
 # Download and build Blueprint
 go get github.com/blue-jay/blueprint
-cd ~/godev/workspace/src/github.com/blue-jay/blueprint
+cd $GOPATH/src/github.com/blue-jay/blueprint
 
 ################################################################################
 # Set Up MySQL Database
@@ -62,7 +62,7 @@ sudo mysql_secure_installation
 jay env make
 
 # Export environment variable
-export JAYCONFIG=$HOME/godev/workspace/src/github.com/blue-jay/blueprint/env.json
+export JAYCONFIG=$GOPATH/src/github.com/blue-jay/blueprint/env.json
 
 # Open env.json in an editor and change the Database.MySQL.Password to match
 # the password you created for the MySQL root user
