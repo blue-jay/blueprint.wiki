@@ -17,7 +17,7 @@ mkdir %USERPROFILE%\godev\workspace
 # %USERPROFILE%\godev\workspace\bin
 
 # Close terminal and reopen
-cd %USERPROFILE%\godev\workspace
+cd %GOPATH%
 
 ################################################################################
 # Install Jay
@@ -32,7 +32,7 @@ go get github.com/blue-jay/jay
 
 # Download and build Blueprint
 go get github.com/blue-jay/blueprint
-cd %USERPROFILE%\godev\workspace\src\github.com\blue-jay\blueprint
+cd %GOPATH%\src\github.com\blue-jay\blueprint
 
 ################################################################################
 # Set Up MySQL Datbaase
@@ -42,7 +42,7 @@ cd %USERPROFILE%\godev\workspace\src\github.com\blue-jay\blueprint
 jay env make
 
 # Export environment variable
-set JAYCONFIG=%USERPROFILE%\godev\workspace\src\github.com\blue-jay\blueprint\env.json
+set JAYCONFIG=%GOPATH%\src\github.com\blue-jay\blueprint\env.json
 
 # Start an instance of MySQL using Docker
 docker run --name=mysql57 -p 3306:3306 -e MYSQL_ALLOW_EMPTY_PASSWORD=yes -d mysql:5.7
