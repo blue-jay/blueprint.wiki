@@ -28,7 +28,7 @@ go get github.com/blue-jay/jay
 
 # Download and build Blueprint
 go get github.com/blue-jay/blueprint
-cd ~/godev/workspace/src/github.com/blue-jay/blueprint
+cd $GOPATH/src/github.com/blue-jay/blueprint
 
 ################################################################################
 # Set Up MySQL Database
@@ -38,7 +38,7 @@ cd ~/godev/workspace/src/github.com/blue-jay/blueprint
 jay env make
 
 # Export environment variable
-export JAYCONFIG=$HOME/godev/workspace/src/github.com/blue-jay/blueprint/env.json
+export JAYCONFIG=$GOPATH/src/github.com/blue-jay/blueprint/env.json
 
 # Start an instance of MySQL using Docker
 docker run --name=mysql57 -p 3306:3306 -e MYSQL_ALLOW_EMPTY_PASSWORD=yes -d mysql:5.7
