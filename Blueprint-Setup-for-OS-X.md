@@ -50,7 +50,7 @@ docker run --name=mysql57 -p 3306:3306 -e MYSQL_ALLOW_EMPTY_PASSWORD=yes -d mysq
 # if you don't want to execute the run command below with sudo
 
 # Apply the initial migration to the database
-jay migrate all
+jay migrate:mysql all
 
 ################################################################################
 # Start Blueprint Webserver
