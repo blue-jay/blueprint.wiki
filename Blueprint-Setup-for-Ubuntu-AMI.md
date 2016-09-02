@@ -77,7 +77,7 @@ export JAYCONFIG=$GOPATH/src/github.com/blue-jay/blueprint/env.json
 # if you don't want to execute the run command below with sudo
 
 # Apply the initial migration to the database
-jay migrate all
+jay migrate:mysql all
 
 ################################################################################
 # Start Blueprint Webserver
