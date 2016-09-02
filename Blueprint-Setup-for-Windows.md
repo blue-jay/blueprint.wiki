@@ -51,7 +51,7 @@ docker run --name=mysql57 -p 3306:3306 -e MYSQL_ALLOW_EMPTY_PASSWORD=yes -d mysq
 # docker container IP (for example: 192.168.99.100)
 
 # Apply the initial migration to the database
-jay migrate all
+jay migrate:mysql all
 
 ################################################################################
 # Start Blueprint Webserver
