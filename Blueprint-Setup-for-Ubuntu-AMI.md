@@ -5,7 +5,7 @@ Tested on AWS with Ubuntu 14.04.
 # Install Go
 ################################################################################
 
-# Download Go
+# Download Go (use any of the latest versions)
 curl -O https://storage.googleapis.com/golang/go1.6.3.linux-amd64.tar.gz
 
 # Extract Go
@@ -70,7 +70,7 @@ jay env make
 # Export environment variable
 export JAYCONFIG=$GOPATH/src/github.com/blue-jay/blueprint/env.json
 
-# Open env.json in an editor and change the Database.MySQL.Password to match
+# Open env.json in an editor and change the MySQL.Password to match
 # the password you created for the MySQL root user
 
 # You may also want to change the Server.HTTPPort in env.json from 80 to 8080
