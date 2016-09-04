@@ -5,7 +5,7 @@ Tested on AWS with Amazon AMI 2016.03.3.
 # Install Go
 ################################################################################
 
-# Download Go
+# Download Go (use any of the latest versions)
 curl -O https://storage.googleapis.com/golang/go1.6.3.linux-amd64.tar.gz
 
 # Extract Go
