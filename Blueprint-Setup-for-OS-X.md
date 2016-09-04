@@ -3,7 +3,7 @@
 # Install Go using Homebrew
 ################################################################################
 
-# Install Go
+# Install Go (use any of the latest versions)
 brew install go
 
 # Create a workspace folder
@@ -43,7 +43,7 @@ export JAYCONFIG=$GOPATH/src/github.com/blue-jay/blueprint/env.json
 # Start an instance of MySQL using Docker
 docker run --name=mysql57 -p 3306:3306 -e MYSQL_ALLOW_EMPTY_PASSWORD=yes -d mysql:5.7
 
-# Open env.json in an editor and change the Database.MySQL.Hostname to your
+# Open env.json in an editor and change the MySQL.Hostname to your
 # docker container IP (for example: 192.168.99.100)
 
 # You may also want to change the Server.HTTPPort in env.json from 80 to 8080
