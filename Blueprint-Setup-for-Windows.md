@@ -3,7 +3,8 @@
 # Install Go
 ################################################################################
 
-# Install Go from MSI installer: https://golang.org/dl/
+# Install Go from MSI installer (use any of the latest versions):
+# https://golang.org/dl/
 
 # Create a workspace folder
 mkdir %USERPROFILE%\godev\workspace
@@ -47,7 +48,7 @@ set JAYCONFIG=%GOPATH%\src\github.com\blue-jay\blueprint\env.json
 # Start an instance of MySQL using Docker
 docker run --name=mysql57 -p 3306:3306 -e MYSQL_ALLOW_EMPTY_PASSWORD=yes -d mysql:5.7
 
-# Open env.json in an editor and change the Database.MySQL.Hostname to your
+# Open env.json in an editor and change the MySQL.Hostname to your
 # docker container IP (for example: 192.168.99.100)
 
 # Apply the initial migration to the database
