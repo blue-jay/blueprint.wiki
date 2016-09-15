@@ -7,4 +7,4 @@
 
 # Optional Tools
 
-- [Use Gorm with Blueprint](https://github.com/blue-jay/core/wiki/Gorm-Driver)
+- [Use Gorm with Blueprint](Gorm-Driver)
