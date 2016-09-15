@@ -7,4 +7,4 @@
 
 # Optional Tools
 
-- [Use Gorm with Blueprint](Gorm-Driver)
+- [Use Gorm with Blueprint](Use-Gorm-with-Blueprint)
