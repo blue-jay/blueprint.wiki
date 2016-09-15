@@ -1,6 +1,6 @@
 # MySQL Driver
 
-To use gorm with Blue Jay, you can add this file to storage/driver/gorm/gorm.go:
+To use gorm with Blue Jay, you can add this file to blue-jay/core/storage/driver/gorm/gorm.go:
 
 ```
 // Package gorm provides a wrapper around the jinzhu/gorm package.
